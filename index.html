@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lush Garden &amp; Cafe — Open-Air Dining in Harsh Nagar, Kanpur</title>
+  <meta
+    name="description"
+    content="Open-air garden cafe and multi-cuisine dining sanctuary beside Motijheel Musical Fountain in Harsh Nagar, Kanpur. North Indian, Pan-Asian, artisan pizzas, craft mocktails, and specialty coffee."
+  />
+  <meta property="og:title" content="Lush Garden &amp; Cafe — Harsh Nagar, Kanpur" />
+  <meta
+    property="og:description"
+    content="Open-air garden cafe and multi-cuisine dining sanctuary beside Motijheel Musical Fountain in Harsh Nagar, Kanpur."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lush Garden &amp; Cafe — Harsh Nagar, Kanpur" />
+  <meta
+    name="twitter:description"
+    content="Open-air garden cafe and multi-cuisine dining sanctuary beside Motijheel Musical Fountain in Harsh Nagar, Kanpur."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Montserrat:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header id="site-header" class="site-header site-header--home">
+    <nav aria-label="Primary Navigation" class="container-wide site-header__nav">
+      <div class="site-header__group">
+        <a href="menu.html" class="nav-link">
+          Menu
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <a href="about.html" class="nav-link">
+          About
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+      </div>
+
+      <div class="site-header__brand">
+        <a id="header-brand" href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--light">
+          <span class="brand-wordmark__top">
+            <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+            <span class="brand-wordmark__name">lush</span>
+          </span>
+          <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+        </a>
+      </div>
+
+      <div class="site-header__group site-header__group--right">
+        <a href="contact.html" class="nav-link">
+          Contact
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <a href="index.html#gallery" class="nav-link">
+          Gallery
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <button type="button" class="nav-link" data-open-reservation>
+          Reserve
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </button>
+      </div>
+
+      <button
+        type="button"
+        id="mobile-menu-open"
+        class="mobile-menu-trigger"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="12" y2="12" />
+          <line x1="4" x2="20" y1="6" y2="6" />
+          <line x1="4" x2="20" y1="18" y2="18" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Full-Screen Editorial Overlay Menu -->
+  <div id="mobile-overlay" class="mobile-overlay" role="dialog" aria-modal="true" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-overlay__top">
+      <a href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--sage brand-wordmark--compact">
+        <span class="brand-wordmark__top">
+          <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+          <span class="brand-wordmark__name">lush</span>
+        </span>
+        <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+      </a>
+      <button type="button" id="mobile-menu-close" class="mobile-overlay__close" aria-label="Close navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-overlay__nav" aria-label="Mobile Menu Links">
+      <a href="index.html" class="mobile-overlay__link" style="transition-delay:0ms">home</a>
+      <a href="menu.html" class="mobile-overlay__link" style="transition-delay:50ms">menu</a>
+      <a href="about.html" class="mobile-overlay__link" style="transition-delay:100ms">about</a>
+      <a href="contact.html" class="mobile-overlay__link" style="transition-delay:150ms">contact</a>
+      <button type="button" class="mobile-overlay__cta" data-open-reservation>Reserve a Table</button>
+    </nav>
+
+    <div class="mobile-overlay__footer">
+      <p>Musical Fountain, Harsh Nagar, Kanpur</p>
+      <p>Open Daily · 1:00 PM – 12:30 AM</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. Full-Bleed Ambient Hero -->
+    <section aria-label="Lush Garden &amp; Cafe Hero" class="hero">
+      <div class="hero__slides">
+        <div class="hero__slide is-active" data-hero-slide>
+          <img
+            src="assets/images/lush/hero-garden-lounge.jpg"
+            alt="Lush Garden &amp; Cafe open-air canopy lounge and warm lights in Harsh Nagar, Kanpur"
+            class="animate-ken-burns"
+          />
+        </div>
+        <div class="hero__slide" data-hero-slide>
+          <img
+            src="assets/images/lush/pavilion-walkway-night.jpg"
+            alt="Illuminated stone garden walkway leading to the draped pavilion at Lush Garden &amp; Cafe"
+            class="animate-ken-burns"
+            loading="lazy"
+          />
+        </div>
+        <div class="hero__slide" data-hero-slide>
+          <img
+            src="assets/images/lush/courtyard-evening-lights.jpg"
+            alt="Evening open-air courtyard dining beneath palms and Edison lights at Lush Garden &amp; Cafe"
+            class="animate-ken-burns"
+            loading="lazy"
+          />
+        </div>
+      </div>
+
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">dine beneath the open sky.</h1>
+        <div class="hero__cta-wrap">
+          <a href="menu.html" aria-label="See Lush Garden &amp; Cafe Menu" class="circular-cta circular-cta--light">
+            <span class="circular-cta__inner">
+              <span class="circular-cta__outer-ring animate-slow-orbit" aria-hidden="true"></span>
+              <span class="circular-cta__inner-ring animate-reverse-orbit" aria-hidden="true"></span>
+              <span class="circular-cta__halo" aria-hidden="true"></span>
+              <span class="circular-cta__viewport">
+                <span class="circular-cta__track">
+                  <span class="circular-cta__slot"><span>SEE</span><span>MENU</span></span>
+                  <span class="circular-cta__slot" aria-hidden="true"><span>SEE</span><span>MENU</span></span>
+                </span>
+              </span>
+            </span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__dots" role="tablist" aria-label="Hero ambience scenes">
+        <button type="button" role="tab" aria-selected="true" aria-label="View garden scene 1" class="hero__dot is-active" data-hero-dot></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="View garden scene 2" class="hero__dot" data-hero-dot></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="View garden scene 3" class="hero__dot" data-hero-dot></button>
+      </div>
+    </section>
+
+    <!-- 2. High-Whitespace Scroll-Scrubbed Statement -->
+    <section id="story-statement" aria-label="Lush Garden &amp; Cafe Story Statement" class="statement-section">
+      <div class="statement-section__inner">
+        <h2 class="statement-section__heading">
+          <span class="reveal-word">open-air</span>
+          <span class="reveal-word">garden</span>
+          <span class="reveal-word">cafe</span>
+          <span class="reveal-word">in</span>
+          <span class="reveal-word">kanpur.</span>
+          <span class="reveal-word">gather</span>
+          <span class="reveal-word">in</span>
+          <span class="reveal-word">greenery,</span>
+          <span class="reveal-word">linger</span>
+          <span class="reveal-word">into</span>
+          <span class="reveal-word">the</span>
+          <span class="reveal-word">night.</span>
+        </h2>
+      </div>
+    </section>
+
+    <!-- 3. Overhead Signature Dishes Carousel -->
+    <section id="dish-carousel" aria-label="Signature Dishes Showcase" class="carousel-section white-marble-surface">
+      <div class="carousel-wrapper">
+        <div class="carousel-stage">
+          <button
+            type="button"
+            id="carousel-peek-prev"
+            class="carousel-peek carousel-peek--prev"
+            aria-label="View previous dish: warm walnut brownie sundae"
+          >
+            <img src="assets/images/lush/dish-brownie-sundae.jpg" alt="warm walnut brownie sundae" loading="lazy" />
+          </button>
+
+          <div class="carousel-center">
+            <div class="carousel-center__halo" aria-hidden="true"></div>
+            <div id="carousel-plate" class="carousel-plate">
+              <img src="assets/images/lush/dish-tandoori-paneer-pizza.jpg" alt="tandoori paneer pizza" />
+            </div>
+          </div>
+
+          <button
+            type="button"
+            id="carousel-peek-next"
+            class="carousel-peek carousel-peek--next"
+            aria-label="View next dish: wok-tossed schezwan noodles"
+          >
+            <img src="assets/images/lush/dish-schezwan-noodles.jpg" alt="wok-tossed schezwan noodles" loading="lazy" />
+          </button>
+        </div>
+
+        <div id="carousel-meta" class="carousel-meta">
+          <h2 id="carousel-title" data-testid="carousel-active-title" class="carousel-title">
+            tandoori paneer pizza
+          </h2>
+          <p id="carousel-subtitle" class="carousel-subtitle">
+            Charred cottage cheese, bell peppers &amp; bubbling mozzarella on a crisp crust
+          </p>
+          <div class="carousel-details tabular-nums">
+            <span id="carousel-price">₹380</span>
+            <span aria-hidden="true">·</span>
+            <a id="carousel-link" href="menu.html#pizzas-pasta" class="carousel-explore">Explore on Menu</a>
+          </div>
+        </div>
+
+        <div class="carousel-bar">
+          <div class="carousel-counter">
+            <div class="carousel-counter__nums tabular-nums">
+              <span id="carousel-current-index" data-testid="carousel-current-index" class="carousel-counter__current">01</span>
+              <span id="carousel-total-index" class="carousel-counter__total">05</span>
+            </div>
+            <div class="carousel-progress">
+              <div id="carousel-progress-fill" class="carousel-progress__fill"></div>
+              <span class="carousel-progress__cap" aria-hidden="true"></span>
+            </div>
+          </div>
+
+          <div class="carousel-controls">
+            <button type="button" id="carousel-prev-btn" class="carousel-arrow carousel-arrow--prev" aria-label="Previous slide">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m15 18-6-6 6-6" />
+              </svg>
+            </button>
+            <button type="button" id="carousel-next-btn" class="carousel-arrow carousel-arrow--next" aria-label="Next slide">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Monumental Eat & Sip Dual Hover Section -->
+    <section aria-label="Eat and Sip Menu Entry" class="eatsip-section">
+      <div class="eatsip-grid">
+        <a
+          href="menu.html#starters"
+          aria-label="eat — Tandoor · Pan-Asian · Artisan Pizzas"
+          class="eatsip-card"
+          data-eatsip-card
+        >
+          <div class="eatsip-medallion" aria-hidden="true">
+            <span class="eatsip-medallion__outer animate-slow-orbit"></span>
+            <span class="eatsip-medallion__inner animate-reverse-orbit"></span>
+            <div class="eatsip-medallion__frame">
+              <img src="assets/images/lush/dish-loaded-nachos-fries.jpg" alt="" loading="lazy" />
+              <div class="eatsip-medallion__scrim"></div>
+            </div>
+          </div>
+          <div class="eatsip-mobile-thumb">
+            <img src="assets/images/lush/dish-loaded-nachos-fries.jpg" alt="Loaded peri-peri fries and crispy starters at Lush Garden &amp; Cafe" loading="lazy" />
+          </div>
+          <span class="eatsip-word">eat</span>
+          <span class="eatsip-caption">Tandoor · Pan-Asian · Artisan Pizzas</span>
+        </a>
+
+        <a
+          href="menu.html#beverages"
+          aria-label="sip — Botanical Coolers · Cold Coffee · Shakes"
+          class="eatsip-card"
+          data-eatsip-card
+        >
+          <div class="eatsip-medallion" aria-hidden="true">
+            <span class="eatsip-medallion__outer animate-slow-orbit"></span>
+            <span class="eatsip-medallion__inner animate-reverse-orbit"></span>
+            <div class="eatsip-medallion__frame">
+              <img src="assets/images/lush/drink-blue-lagoon-mojito.jpg" alt="" loading="lazy" />
+              <div class="eatsip-medallion__scrim"></div>
+            </div>
+          </div>
+          <div class="eatsip-mobile-thumb">
+            <img src="assets/images/lush/drink-blue-lagoon-mojito.jpg" alt="Fresh mint and citrus botanical mocktail at Lush Garden &amp; Cafe" loading="lazy" />
+          </div>
+          <span class="eatsip-word">sip</span>
+          <span class="eatsip-caption">Botanical Coolers · Cold Coffee · Shakes</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 5. Asymmetric Editorial Collage Gallery -->
+    <section id="gallery" aria-label="Lush Garden &amp; Cafe Editorial Gallery" class="gallery-section">
+      <div class="gallery-inner">
+        <!-- Upper Mosaic -->
+        <div class="mosaic-grid">
+          <div class="mosaic-col-5" data-parallax-slow>
+            <button type="button" class="collage-card" data-photo-id="g-pavilion-walkway" aria-label="Inspect photo: The glowing stone walkway into our draped evening pavilion">
+              <div class="collage-card__frame aspect-4-5">
+                <img src="assets/images/lush/pavilion-walkway-night.jpg" alt="Illuminated stone garden walkway leading to the draped evening pavilion at Lush Garden &amp; Cafe" loading="lazy" />
+                <div class="collage-card__overlay">
+                  <span class="collage-card__caption">The glowing stone walkway into our draped evening pavilion</span>
+                </div>
+              </div>
+            </button>
+
+            <div class="mosaic-circle-wrap">
+              <div class="mosaic-circle-size">
+                <button type="button" class="collage-card" data-photo-id="g-nachos" aria-label="Inspect photo: Crisp loaded starters crafted for lingering conversations">
+                  <span class="collage-card__ring-gold" aria-hidden="true"></span>
+                  <span class="collage-card__ring-subtle" aria-hidden="true"></span>
+                  <div class="collage-card__frame collage-card__frame--round aspect-1-1">
+                    <img src="assets/images/lush/dish-loaded-nachos-fries.jpg" alt="Loaded peri-peri fries and nachos served with dipping bowls on wooden board" loading="lazy" />
+                    <div class="collage-card__overlay">
+                      <span class="collage-card__caption">Crisp loaded starters crafted for lingering conversations</span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="mosaic-col-7 mosaic-col-offset-top" data-parallax-fast>
+            <button type="button" class="collage-card" data-photo-id="g-hero-lounge" aria-label="Inspect photo: Dusk settles over our open-air canopy lounge">
+              <div class="collage-card__frame aspect-16-10">
+                <img src="assets/images/lush/hero-garden-lounge.jpg" alt="Open-air garden lounge with tufted sofas, white canopy drapes and string lights" loading="lazy" />
+                <div class="collage-card__overlay">
+                  <span class="collage-card__caption">Dusk settles over our open-air canopy lounge</span>
+                </div>
+              </div>
+            </button>
+
+            <div class="mosaic-subgrid-2">
+              <button type="button" class="collage-card" data-photo-id="g-palm-daytime" aria-label="Inspect photo: Sunlit afternoons beneath swaying palms in Harsh Nagar">
+                <div class="collage-card__frame aspect-4-46">
+                  <img src="assets/images/lush/garden-palm-daytime.jpg" alt="Daytime palm garden seating with woven egg chair and I Love Lush sign" loading="lazy" />
+                  <div class="collage-card__overlay">
+                    <span class="collage-card__caption">Sunlit afternoons beneath swaying palms in Harsh Nagar</span>
+                  </div>
+                </div>
+              </button>
+
+              <div class="mosaic-stack-offset">
+                <button type="button" class="collage-card" data-photo-id="g-cabana" aria-label="Inspect photo: Private fairy-lit garden cabanas surrounded by trimmed hedges">
+                  <div class="collage-card__frame aspect-4-34">
+                    <img src="assets/images/lush/cabana-teepee-greenery.jpg" alt="Manicured lush green garden hedges and warm fairy-lit teepee cabana" loading="lazy" />
+                    <div class="collage-card__overlay">
+                      <span class="collage-card__caption">Private fairy-lit garden cabanas surrounded by trimmed hedges</span>
+                    </div>
+                  </div>
+                </button>
+
+                <button type="button" class="collage-card" data-photo-id="g-velvet-pavilion" aria-label="Inspect photo: Botanical velvet seating inside the covered terrace">
+                  <div class="collage-card__frame aspect-16-10">
+                    <img src="assets/images/lush/pavilion-velvet-interior.jpg" alt="Botanical printed velvet chairs inside the draped pavilion at night" loading="lazy" />
+                    <div class="collage-card__overlay">
+                      <span class="collage-card__caption">Botanical velvet seating inside the covered terrace</span>
+                    </div>
+                  </div>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Centered Editorial Interlude -->
+        <div class="gallery-interlude">
+          <div class="gallery-interlude__arc-lg" aria-hidden="true"></div>
+          <div class="gallery-interlude__arc-sm" aria-hidden="true"></div>
+
+          <h2 class="gallery-interlude__title">crafted for unhurried evenings</h2>
+
+          <div class="gallery-interlude__cta">
+            <a href="menu.html" aria-label="Explore Full Menu" class="circular-cta circular-cta--dark">
+              <span class="circular-cta__inner">
+                <span class="circular-cta__outer-ring animate-slow-orbit" aria-hidden="true"></span>
+                <span class="circular-cta__inner-ring animate-reverse-orbit" aria-hidden="true"></span>
+                <span class="circular-cta__halo" aria-hidden="true"></span>
+                <span class="circular-cta__viewport">
+                  <span class="circular-cta__track">
+                    <span class="circular-cta__slot"><span>SEE</span><span>MENU</span></span>
+                    <span class="circular-cta__slot" aria-hidden="true"><span>SEE</span><span>MENU</span></span>
+                  </span>
+                </span>
+              </span>
+            </a>
+          </div>
+
+          <svg class="gallery-interlude__sprig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+        </div>
+
+        <!-- Lower Mosaic -->
+        <div class="mosaic-grid">
+          <div class="mosaic-col-7">
+            <div class="mosaic-subgrid-2 mosaic-subgrid-2--end">
+              <button type="button" class="collage-card" data-photo-id="g-courtyard-night" aria-label="Inspect photo: Warm Edison glow across the open-air courtyard">
+                <div class="collage-card__frame aspect-4-35">
+                  <img src="assets/images/lush/courtyard-evening-lights.jpg" alt="Open-air evening courtyard dining tables under palms and Edison bulbs" loading="lazy" />
+                  <div class="collage-card__overlay">
+                    <span class="collage-card__caption">Warm Edison glow across the open-air courtyard</span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" class="collage-card" data-photo-id="g-ivy-pergola" aria-label="Inspect photo: The ivy-draped pergola corridor after sunset">
+                <div class="collage-card__frame aspect-3-4">
+                  <img src="assets/images/lush/ivy-pergola-dining.jpg" alt="Ivy-draped open pergola dining corridor illuminated at night" loading="lazy" />
+                  <div class="collage-card__overlay">
+                    <span class="collage-card__caption">The ivy-draped pergola corridor after sunset</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+
+            <button type="button" class="collage-card" data-photo-id="g-fountain" aria-label="Inspect photo: Steps from the glowing Motijheel Musical Fountain">
+              <div class="collage-card__frame aspect-16-9">
+                <img src="assets/images/lush/motijheel-musical-fountain.jpg" alt="Illuminated Motijheel Musical Fountain glowing beside Lush Garden &amp; Cafe" loading="lazy" />
+                <div class="collage-card__overlay">
+                  <span class="collage-card__caption">Steps from the glowing Motijheel Musical Fountain</span>
+                </div>
+              </div>
+            </button>
+          </div>
+
+          <div class="mosaic-col-5 mosaic-col-offset-sm">
+            <button type="button" class="collage-card" data-photo-id="g-glasshouse" aria-label="Inspect photo: Our air-conditioned indoor glasshouse overlooking the greens">
+              <div class="collage-card__frame aspect-4-3">
+                <img src="assets/images/lush/indoor-glasshouse-lounge.jpg" alt="Sunlit indoor glasshouse lounge with teal velvet seating and garden windows" loading="lazy" />
+                <div class="collage-card__overlay">
+                  <span class="collage-card__caption">Our air-conditioned indoor glasshouse overlooking the greens</span>
+                </div>
+              </div>
+            </button>
+
+            <div class="mosaic-pair-tight">
+              <button type="button" class="collage-card" data-photo-id="g-rattan-swing" aria-label="Inspect photo: Quiet corners in woven rattan swings">
+                <div class="collage-card__frame collage-card__frame--round aspect-1-1">
+                  <img src="assets/images/lush/rattan-swing-garden.jpg" alt="Woven rattan swing chair overlooking the twilight garden" loading="lazy" />
+                  <div class="collage-card__overlay">
+                    <span class="collage-card__caption">Quiet corners in woven rattan swings</span>
+                  </div>
+                </div>
+              </button>
+
+              <button type="button" class="collage-card" data-photo-id="g-lush-sign" aria-label="Inspect photo: Evening arrivals under the I ♥ LUSH marquee">
+                <div class="collage-card__frame aspect-4-5">
+                  <img src="assets/images/lush/i-love-lush-night-sign.jpg" alt="Illuminated I Love Lush botanical sign at night" loading="lazy" />
+                  <div class="collage-card__overlay">
+                    <span class="collage-card__caption">Evening arrivals under the I ♥ LUSH marquee</span>
+                  </div>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expandable Extra Photos -->
+        <div id="gallery-extra" class="gallery-extra" hidden></div>
+
+        <!-- Instagram / Load More -->
+        <div id="gallery-more-wrap" class="gallery-more">
+          <button type="button" id="gallery-load-more" class="gallery-more__btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+            <span class="gallery-more__label">Load more</span>
+            <span class="gallery-more__dots" aria-hidden="true">
+              <span class="gallery-more__dot"></span>
+              <span class="gallery-more__dot"></span>
+              <span class="gallery-more__dot"></span>
+            </span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Photo Lightbox Modal -->
+      <div id="gallery-lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+        <div class="lightbox-dialog">
+          <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close photo preview">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+          <div class="lightbox-media">
+            <img id="lightbox-img" src="" alt="" />
+          </div>
+          <div class="lightbox-footer">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+            <span id="lightbox-zone" class="lightbox-zone"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 3-Tier Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container-wide footer-tier1">
+      <a href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--sage">
+        <span class="brand-wordmark__top">
+          <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+          <span class="brand-wordmark__name">lush</span>
+        </span>
+        <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+      </a>
+
+      <nav aria-label="Footer Navigation" class="footer-nav">
+        <a href="menu.html" class="footer-nav__link">Menu</a>
+        <a href="about.html" class="footer-nav__link">About</a>
+        <a href="contact.html" class="footer-nav__link">Contact</a>
+        <a href="index.html#gallery" class="footer-nav__link">Gallery</a>
+      </nav>
+    </div>
+
+    <div class="footer-tier2">
+      <div class="footer-leaves" aria-hidden="true">
+        <svg class="footer-leaf footer-leaf--1" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--2" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--3" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--4" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--5" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+      </div>
+
+      <div class="dark-marble-surface footer-banner">
+        <div class="container-wide footer-banner__inner">
+          <a href="tel:+918009775533" class="footer-phone tabular-nums">+91 80097 75533</a>
+          <button type="button" class="footer-reserve-btn" data-open-reservation>reserve a table</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-wide footer-tier3">
+      <div class="footer-cols">
+        <div>
+          <h4 class="footer-col__heading">lush garden &amp; cafe</h4>
+          <address class="footer-col__body">
+            <p>Musical Fountain, Near Nagar Nigam</p>
+            <p>Harsh Nagar, Motijheel, Kanpur 208002</p>
+          </address>
+        </div>
+
+        <div>
+          <h4 class="footer-col__heading">business hours</h4>
+          <div class="footer-col__body">
+            <p>Open Daily</p>
+            <p class="tabular-nums">1:00 pm to 12:30 am</p>
+          </div>
+        </div>
+
+        <div class="footer-col--right">
+          <p class="footer-signature">harsh nagar · kanpur</p>
+          <p class="footer-rating">4.3 ★ · 1,660+ Google reviews</p>
+          <p class="footer-copy">© <span id="footer-year">2026</span> Lush Garden &amp; Cafe</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div id="reservation-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="dark-marble-surface modal-header">
+        <div>
+          <p class="modal-header__kicker">Harsh Nagar · Motijheel, Kanpur</p>
+          <h2 id="reserve-modal-title" class="modal-header__title">reserve a table</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-reservation aria-label="Close reservation dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="reservation-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Tasting Shortlist Slide-Over Drawer -->
+  <div id="shortlist-drawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-label="Table Shortlist Bag" hidden>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-head__title-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#55704A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <h2 class="drawer-head__title">your table shortlist</h2>
+        </div>
+        <button type="button" class="drawer-close" data-close-bag aria-label="Close shortlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="shortlist-drawer-body" class="drawer-body"></div>
+      <div id="shortlist-drawer-foot" class="drawer-foot" hidden></div>
+    </aside>
+  </div>
+
+  <script type="module" src="js/common.js"></script>
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

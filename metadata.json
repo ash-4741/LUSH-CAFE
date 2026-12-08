@@ -1,0 +1,6 @@
+{
+  "name": "Lush Garden & Cafe",
+  "description": "Open-air garden cafe and multi-cuisine dining sanctuary beside Motijheel Musical Fountain in Harsh Nagar, Kanpur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

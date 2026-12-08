@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Lush Garden &amp; Cafe, Harsh Nagar, Kanpur</title>
+  <meta
+    name="description"
+    content="Visit Lush Garden &amp; Cafe beside Motijheel Musical Fountain, Near Nagar Nigam, Harsh Nagar, Kanpur. Call +91 80097 75533 or book a garden event."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Montserrat:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header site-header--solid">
+    <nav aria-label="Primary Navigation" class="container-wide site-header__nav">
+      <div class="site-header__group">
+        <a href="menu.html" class="nav-link">
+          Menu
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <a href="about.html" class="nav-link">
+          About
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+      </div>
+
+      <div class="site-header__brand">
+        <a id="header-brand" href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--sage">
+          <span class="brand-wordmark__top">
+            <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+            <span class="brand-wordmark__name">lush</span>
+          </span>
+          <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+        </a>
+      </div>
+
+      <div class="site-header__group site-header__group--right">
+        <a href="contact.html" class="nav-link is-active" aria-current="page">
+          Contact
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <a href="index.html#gallery" class="nav-link">
+          Gallery
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </a>
+        <button type="button" class="nav-link" data-open-reservation>
+          Reserve
+          <span class="nav-link__indicator" aria-hidden="true">
+            <span class="nav-link__line"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__dot"></span>
+            <span class="nav-link__line"></span>
+          </span>
+        </button>
+      </div>
+
+      <button type="button" id="mobile-menu-open" class="mobile-menu-trigger" aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="12" y2="12" />
+          <line x1="4" x2="20" y1="6" y2="6" />
+          <line x1="4" x2="20" y1="18" y2="18" />
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <div id="mobile-overlay" class="mobile-overlay" role="dialog" aria-modal="true" aria-label="Mobile Navigation" hidden>
+    <div class="mobile-overlay__top">
+      <a href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--sage brand-wordmark--compact">
+        <span class="brand-wordmark__top">
+          <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+          <span class="brand-wordmark__name">lush</span>
+        </span>
+        <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+      </a>
+      <button type="button" id="mobile-menu-close" class="mobile-overlay__close" aria-label="Close navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-overlay__nav" aria-label="Mobile Menu Links">
+      <a href="index.html" class="mobile-overlay__link" style="transition-delay:0ms">home</a>
+      <a href="menu.html" class="mobile-overlay__link" style="transition-delay:50ms">menu</a>
+      <a href="about.html" class="mobile-overlay__link" style="transition-delay:100ms">about</a>
+      <a href="contact.html" class="mobile-overlay__link" style="transition-delay:150ms">contact</a>
+      <button type="button" class="mobile-overlay__cta" data-open-reservation>Reserve a Table</button>
+    </nav>
+
+    <div class="mobile-overlay__footer">
+      <p>Musical Fountain, Harsh Nagar, Kanpur</p>
+      <p>Open Daily · 1:00 PM – 12:30 AM</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="container-editorial contact-top">
+      <div class="split-12 split-12--center">
+        <div class="col-lg-5">
+          <h1 class="contact-heading">
+            come in,<br />
+            have a seat
+          </h1>
+
+          <dl class="contact-list">
+            <div>
+              <dt>phone</dt>
+              <dd class="tabular-nums">
+                <a href="tel:+918009775533" class="contact-list__link">+91 80097 75533</a>
+              </dd>
+            </div>
+
+            <div>
+              <dt>email</dt>
+              <dd>
+                <a href="mailto:hello@lushgardencafe.in" class="contact-list__link">hello@lushgardencafe.in</a>
+              </dd>
+            </div>
+
+            <div>
+              <dt>address</dt>
+              <dd>
+                <p>Musical Fountain, Near Nagar Nigam</p>
+                <p>Harsh Nagar, Motijheel, Kanpur 208002</p>
+                <a
+                  href="https://www.google.com/maps?q=26.4765854,80.3168123"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="contact-maps-link"
+                >
+                  Open in Google Maps
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" />
+                  </svg>
+                </a>
+              </dd>
+            </div>
+
+            <div>
+              <dt>hours</dt>
+              <dd>
+                <p>Open Daily</p>
+                <p class="tabular-nums">1:00 pm to 12:30 am</p>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="photo-stack-12 photo-stack-12--center">
+            <div class="span-5 photo-stack-col">
+              <div class="photo-medallion">
+                <div class="photo-medallion__inner">
+                  <img src="assets/images/lush/rattan-swing-garden.jpg" alt="Woven rattan swing overlooking the lawn at Lush Garden &amp; Cafe" />
+                </div>
+              </div>
+              <div class="photo-card photo-card--sm aspect-4-3">
+                <img src="assets/images/lush/lush-entrance-gate.jpg" alt="Illuminated Lush Garden &amp; Cafe entrance gate in Harsh Nagar, Kanpur" />
+              </div>
+            </div>
+
+            <div class="span-7 photo-card aspect-4-5">
+              <img src="assets/images/lush/courtyard-evening-lights.jpg" alt="Evening courtyard seating under palms and warm lights at Lush Garden &amp; Cafe" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-form-section">
+      <div class="dark-marble-surface contact-marble-card">
+        <div class="contact-card__head">
+          <h2 class="contact-card__title">
+            want to chat?<br />
+            get in touch!
+          </h2>
+          <p class="contact-card__sub">
+            Private garden celebrations, group bookings, or catering inquiries in Kanpur.
+          </p>
+        </div>
+
+        <div id="contact-form-container"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-wide footer-tier1">
+      <a href="index.html" aria-label="Lush Garden &amp; Cafe Home" class="brand-wordmark brand-wordmark--sage">
+        <span class="brand-wordmark__top">
+          <svg class="brand-wordmark__leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+          </svg>
+          <span class="brand-wordmark__name">lush</span>
+        </span>
+        <span class="brand-wordmark__tagline">garden &amp; cafe</span>
+      </a>
+      <nav aria-label="Footer Navigation" class="footer-nav">
+        <a href="menu.html" class="footer-nav__link">Menu</a>
+        <a href="about.html" class="footer-nav__link">About</a>
+        <a href="contact.html" class="footer-nav__link">Contact</a>
+        <a href="index.html#gallery" class="footer-nav__link">Gallery</a>
+      </nav>
+    </div>
+
+    <div class="footer-tier2">
+      <div class="footer-leaves" aria-hidden="true">
+        <svg class="footer-leaf footer-leaf--1" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--2" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--3" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--4" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+        <svg class="footer-leaf footer-leaf--5" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>
+      </div>
+      <div class="dark-marble-surface footer-banner">
+        <div class="container-wide footer-banner__inner">
+          <a href="tel:+918009775533" class="footer-phone tabular-nums">+91 80097 75533</a>
+          <button type="button" class="footer-reserve-btn" data-open-reservation>reserve a table</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-wide footer-tier3">
+      <div class="footer-cols">
+        <div>
+          <h4 class="footer-col__heading">lush garden &amp; cafe</h4>
+          <address class="footer-col__body">
+            <p>Musical Fountain, Near Nagar Nigam</p>
+            <p>Harsh Nagar, Motijheel, Kanpur 208002</p>
+          </address>
+        </div>
+        <div>
+          <h4 class="footer-col__heading">business hours</h4>
+          <div class="footer-col__body">
+            <p>Open Daily</p>
+            <p class="tabular-nums">1:00 pm to 12:30 am</p>
+          </div>
+        </div>
+        <div class="footer-col--right">
+          <p class="footer-signature">harsh nagar · kanpur</p>
+          <p class="footer-rating">4.3 ★ · 1,660+ Google reviews</p>
+          <p class="footer-copy">© <span id="footer-year">2026</span> Lush Garden &amp; Cafe</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="reservation-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title" hidden>
+    <div class="modal-panel">
+      <div class="dark-marble-surface modal-header">
+        <div>
+          <p class="modal-header__kicker">Harsh Nagar · Motijheel, Kanpur</p>
+          <h2 id="reserve-modal-title" class="modal-header__title">reserve a table</h2>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-reservation aria-label="Close reservation dialog">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="reservation-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="shortlist-drawer" class="drawer-backdrop" role="dialog" aria-modal="true" aria-label="Table Shortlist Bag" hidden>
+    <aside class="drawer-panel">
+      <div class="drawer-head">
+        <div class="drawer-head__title-wrap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#55704A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <h2 class="drawer-head__title">your table shortlist</h2>
+        </div>
+        <button type="button" class="drawer-close" data-close-bag aria-label="Close shortlist">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+      <div id="shortlist-drawer-body" class="drawer-body"></div>
+      <div id="shortlist-drawer-foot" class="drawer-foot" hidden></div>
+    </aside>
+  </div>
+
+  <script type="module" src="js/common.js"></script>
+  <script type="module" src="js/contact.js"></script>
+</body>
+</html>
